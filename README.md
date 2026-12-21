@@ -2,6 +2,7 @@
 
 [![Glama MCP connector](https://glama.ai/mcp/connectors/com.chinamedvoyage/hospital-directory/badges/score.svg)](https://glama.ai/mcp/connectors/com.chinamedvoyage/hospital-directory)
 [![mcptry](https://mcptry.com/badge/com.chinamedvoyage/hospital-directory)](https://mcptry.com/servers/com.chinamedvoyage/hospital-directory)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/pgz-github/china-hospitals-mcp)
 
 A public, read-only **Model Context Protocol (MCP)** remote server that lets AI assistants search **108 verified hospitals across 14 Chinese cities** by city, medical specialty, and international insurance direct-billing support.
 
@@ -59,6 +60,7 @@ curl -sS -X POST https://www.chinamedvoyage.com/mcp \
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=chinamedvoyage)
 - [Glama Connector Directory](https://glama.ai/mcp/connectors/com.chinamedvoyage/hospital-directory)
 - [mcptry Directory](https://mcptry.com/servers/com.chinamedvoyage/hospital-directory)
+- [mcpservers.org Directory](https://mcpservers.org/servers/pgz-github/china-hospitals-mcp)
 
 ---
 
